@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Centro Veterinario Latido Animal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --azul-indigo: #3F51B5;
+      --blanco: #ffffff;
+      --rojo: #FF4C4C;
+      --gris: #f9f9f9;
+      --texto: #333;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--gris);
+      color: var(--texto);
+    }
+
+    header {
+      background-color: var(--azul-indigo);
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header img {
+      height: 60px;
+    }
+
+    nav a {
+      margin-left: 15px;
+      text-decoration: none;
+      color: var(--blanco);
+      font-weight: bold;
+    }
+
+    nav a.boton {
+      background-color: var(--rojo);
+      padding: 8px 15px;
+      border-radius: 5px;
+      color: white;
+    }
+
+    .hero {
+      background-color: var(--azul-indigo);
+      padding: 80px 20px;
+      text-align: center;
+      color: var(--blanco);
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    section {
+      padding: 40px 20px;
+      background-color: var(--blanco);
+      text-align: center;
+    }
+
+    section h3 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--azul-indigo);
+      margin-bottom: 30px;
+    }
+
+    .servicios {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .servicio {
+      width: 220px;
+      border: 2px solid var(--azul-indigo);
+      border-radius: 10px;
+      padding: 20px;
+      background-color: var(--blanco);
+    }
+
+    .servicio h4 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--rojo);
+    }
+
+    .nosotros {
+      background-color: #eef1ff;
+    }
+
+    .nosotros p {
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 18px;
+    }
+
+    .nosotros img {
+      margin-top: 20px;
+      max-width: 300px;
+      border-radius: 10px;
+    }
+
+    .contacto {
+      background-color: #fff9f9;
+    }
+
+    .contacto p {
+      font-size: 18px;
+      margin: 10px 0;
+    }
+
+    footer {
+      background-color: var(--azul-indigo);
+      color: var(--blanco);
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav {
+        margin-top: 10px;
+      }
+      nav a.boton {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo-latido-animal.png" alt="Centro Veterinario Latido Animal" />
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+      <a href="https://wa.me/5215573252202?text=Hola%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota" class="boton" target="_blank">Agendar Cita</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="inicio">
+    <h2>Cuidamos lo que más late en tu vida</h2>
+    <p>Atención veterinaria con amor, experiencia y compromiso.</p>
+  </div>
+
+  <section id="servicios">
+    <h3>Servicios</h3>
+    <div class="servicios">
+      <div class="servicio">
+        <h4>Consulta General</h4>
+        <p>Chequeos completos para tu mascota.</p>
+      </div>
+      <div class="servicio">
+        <h4>Vacunación</h4>
+        <p>Protección contra enfermedades comunes.</p>
+      </div>
+      <div class="servicio">
+        <h4>Estética Canina</h4>
+        <p>Baño, corte y amor para tu peludo.</p>
+      </div>
+      <div class="servicio">
+        <h4>Cirugías</h4>
+        <p>Procedimientos quirúrgicos seguros y profesionales.</p>
+      </div>
+      <div class="servicio">
+        <h4>Estudios de laboratorio</h4>
+        <p>Diagnóstico clínico preciso y rápido.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="nosotros" id="nosotros">
+    <h3>Nosotros</h3>
+    <p>En Latido Animal contamos con personal capacitado y con vocación para brindarle atención profesional y amorosa a tu mascota. ¡Porque sabemos que es parte de tu familia!</p>
+    <img src="personal-veterinario.jpg" alt="Nuestro equipo veterinario" />
+  </section>
+
+  <section class="contacto" id="contacto">
+    <h3>Contacto</h3>
+    <p><strong>Teléfono fijo:</strong> 55 9677 4701</p>
+    <p><strong>WhatsApp:</strong> 55 7325 2202</p>
+    <p><strong>Correo:</strong> centroveterinariolatidoanimal@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Centro Veterinario Latido Animal. Todos los derechos reservados.</p>
+    <p>Tu mascota, nuestro corazón ❤️</p>
+  </footer>
+
+</body>
+</html>
